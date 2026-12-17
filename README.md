@@ -17,4 +17,6 @@ Base de datos relacional diseñada para gestionar las ventas, pedidos, catálogo
 - `pedido_producto`: Detalle de productos por pedido (`id`, `cantidad`, `subtotal`, `id_pedido`, `id_producto`).
 - `pago`: Transacciones asociadas a cada orden (`id_pago`, `metodo_pago`, `monto_total`, `fecha_pago`, `id_pedido`).
 
-
+## Contenido del Repositorio
+- `perritos_mocari.sql`: Respaldo completo (estructura y datos de prueba) listo para importar en XAMPP / MariaDB.
+- `Proyecto final - Base de Datos I --.pdf`: Informe completo con modelo entidad-relación, álgebra relacional, creación de tablas y consultas SQL.
