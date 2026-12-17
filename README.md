@@ -5,11 +5,11 @@ Proyecto final de Ingeniería en Sistemas
 ## Descripción
 Base de datos relacional diseñada para gestionar las ventas, pedidos, catálogo de productos, pagos y entregas a domicilio del local de comidas rápidas **Perritos Mocarí**.
 
-## 👥 Autor y Docente
+## Autor y Docente
 - **Integrante:** Victor Daniel Cano Chavarría
 - **Profesor:** Alexander Fernández Arango
 
-## 🗂️ Estructura de la Base de Datos
+## Estructura de la Base de Datos
 - `cliente`: Registro de clientes (`id_cliente`, `nombre`, `telefono`, `direccion`, `barrio`).
 - `repartidor`: Datos de domiciliarios (`id_repartidor`, `nombre`, `telefono`, `placa_vehiculo`).
 - `producto`: Catálogo del menú (`id_producto`, `nombre_producto`, `descripcion`, `precio`).
